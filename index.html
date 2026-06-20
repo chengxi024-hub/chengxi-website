@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheng Xi（程曦）— 武汉理工大学 · 机电工程学院</title>
+  <meta name="description" content="程曦，武汉理工大学机电工程学院机械工程卓越工程师班学生个人主页。热爱机械设计与智能机器人技术。" />
+  <meta name="theme-color" content="#f8f7f4" />
+  <meta property="og:title" content="Cheng Xi（程曦）" />
+  <meta property="og:description" content="武汉理工大学机电工程学院 · 机械工程卓越工程师班" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=JetBrains+Mono:wght@400;500&family=Long+Cang&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ======================================================
+     SCROLL PROGRESS BAR
+====================================================== -->
+<div class="scroll-progress"></div>
+
+<!-- ======================================================
+     FIXED NAVIGATION
+====================================================== -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" data-i18n="nav.logo">程曦</a>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="lang-toggle" aria-label="切换语言" data-i18n="lang.switch">中文</button>
+      <button class="print-btn" id="print-btn" aria-label="打印简历" title="打印简历">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17">
+          <polyline points="6 9 6 2 18 2 18 9"/>
+          <path d="M6 12H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+          <rect x="6" y="14" width="12" height="8"/>
+        </svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" aria-label="切换暗黑模式">
+        <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+          <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+  <!-- ======================================================
+       HEADER
+  ====================================================== -->
+  <header class="site-header">
+    <h1 class="hero-name" data-i18n="header.name">程 曦</h1>
+    <div class="tagline" data-i18n-html="header.tagline">
+      武汉理工大学<span>·</span>机电工程学院<span>·</span>机械工程卓越工程师班
+    </div>
+  </header>
+
+  <!-- Print-only contact header (visible only when printing) -->
+  <div class="print-only print-contact-header" id="print-contact-header">
+    <div class="print-contact-line" id="print-contact-line"></div>
+  </div>
+
+  <!-- ======================================================
+       BIO
+  ====================================================== -->
+  <section class="bio-section" id="about">
+    <div class="bio-avatar">
+      <img src="assets/头像.jpg" alt="程曦"
+           style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--border);display:block"
+           loading="lazy"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+      <div class="avatar-placeholder" style="display:none;">程</div>
+    </div>
+    <div class="bio-text">
+      <p data-i18n-html="bio.intro">
+        Hi! I'm <strong>Cheng Xi</strong>, an undergraduate student in the Mechanical Engineering
+        Excellence Engineer Program at Wuhan University of Technology. Passionate about mechanical
+        design and intelligent robotics, I strive to turn creative ideas into precise engineering solutions.
+      </p>
+      <details class="bio-detail">
+        <summary class="bio-detail-toggle" data-i18n="bio.toggle">Detail Information</summary>
+        <div class="bio-detail-content">
+          <p data-i18n="bio.detail1">你好！我是<strong>程曦</strong>，武汉理工大学机电工程学院机械工程卓越班本科生。热爱机械设计与智能机器人技术，致力于将创意转化为精密的工程解决方案。</p>
+          <p data-i18n="bio.detail2">对机械结构设计、机器人技术和智能制造有着深厚的热情。在课程学习之外，积极参与机器人竞赛和工程项目，将理论知识应用于解决实际问题。我相信优秀的工程设计来自于对细节的极致追求和对原理的深刻理解。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Social Links -->
+  <div class="social-links">
+    <a class="social-btn" href="mailto:382365@whut.edu.cn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+      <span data-i18n="social.email">Email</span>
+    </a>
+    <a class="social-btn" href="https://github.com/chengxi024-hub" target="_blank">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+      <span data-i18n="social.github">GitHub</span>
+    </a>
+    <a class="social-btn" href="#" target="_blank">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><rect x="2" y="5" width="20" height="13" rx="3"/><path d="M7 5V2l5-1 5 1v3"/><circle cx="9" cy="14" r="1.5" fill="currentColor" stroke="none"/><circle cx="15" cy="14" r="1.5" fill="currentColor" stroke="none"/></svg>
+      <span data-i18n="social.bilibili">Bilibili</span>
+    </a>
+    <a class="social-btn" href="assets/wechat.jpg" target="_blank">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="15" height="15"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.2c-1.1 0-2.14-.2-3.1-.57L6 20.5l1-3.1A8.32 8.32 0 0 1 3.5 11.5a8.38 8.38 0 0 1 8.5-8.5 8.38 8.38 0 0 1 9 8.5Z"/><circle cx="9" cy="11" r="1.2" fill="currentColor" stroke="none"/><circle cx="14" cy="11" r="1.2" fill="currentColor" stroke="none"/></svg>
+      <span data-i18n="social.wechat">WeChat</span>
+    </a>
+    <a class="social-btn" href="https://www.douyin.com/user/self" target="_blank">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+      <span data-i18n="social.tiktok">TikTok</span>
+    </a>
+  </div>
+
+  <hr class="unseen-section-divider" />
+
+  <!-- ======================================================
+       EDUCATION
+  ====================================================== -->
+  <section id="education">
+    <h2 class="section-title" data-i18n="section.education">Education</h2>
+    <ul class="edu-list">
+      <li class="edu-item">
+        <div class="edu-years" data-i18n="edu.whut.years">2025.09 — 至今</div>
+        <div class="edu-logo-cell">
+          <img class="edu-logo-img" src="assets/wut.png" alt="WHUT" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+          <div class="edu-logo-placeholder" style="display:none;">WHUT</div>
+        </div>
+        <div class="edu-content">
+          <div class="school">
+            <a href="https://www.whut.edu.cn/" target="_blank" data-i18n="edu.whut.school">Wuhan University of Technology (WHUT)</a>
+          </div>
+          <div class="dept" data-i18n="edu.whut.dept">School of Mechanical and Electronic Engineering</div>
+          <div class="degree" data-i18n="edu.whut.degree">机械工程卓越工程师班 · 本科</div>
+        </div>
+      </li>
+      <li class="edu-item">
+        <div class="edu-years" data-i18n="edu.highschool.years">2022.09 — 2025.06</div>
+        <div class="edu-logo-cell">
+          <img class="edu-logo-img" src="assets/logo.png" alt="鄂南高中" loading="lazy"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+          <div class="edu-logo-placeholder" style="display:none;">鄂南</div>
+        </div>
+        <div class="edu-content">
+          <div class="school" data-i18n="edu.highschool.school">湖北省鄂南高级中学</div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <hr class="unseen-section-divider" />
+
+  <!-- ======================================================
+       PROJECTS
+  ====================================================== -->
+  <section id="projects">
+    <h2 class="section-title" data-i18n="section.projects">Projects</h2>
+    <ul class="oss-list">
+
+      <li class="oss-item" data-project="handy">
+        <div class="oss-thumb">
+          <img src="assets/项目1.png" alt="Handy家用机器人" loading="lazy"
+               style="width:240px;border-radius:5px;border:1px solid var(--border);display:block"
+               onerror="this.outerHTML='<div class=oss-thumb-placeholder style=width:240px;height:150px>Handy</div>'" />
+        </div>
+        <div class="oss-body">
+          <div class="proj-name" data-i18n="proj.handy.name">Handy 家用机器人</div>
+          <div class="proj-meta" data-i18n="proj.handy.meta">中国高校智能机器人创意大赛 · 省级二等奖 · 2025 · Project Lead</div>
+          <div class="proj-desc" data-i18n="proj.handy.desc">
+            设计并制作了一款多功能家用服务机器人。基于 NVIDIA Jetson AGX Xavier + ROS Noetic 平台，
+            集成 SLAM 自主导航、6自由度机械臂抓取与手机 APP 远程控制。底盘采用差速驱动，
+            搭载 EtherCAT 总线伺服电机，支持 1.0m/s 移动速度，具备 SOS 紧急呼叫功能。
+          </div>
+          <div class="proj-docs">
+            <button class="doc-link" data-doc-trigger="handy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span data-i18n="proj.docs">项目文档</span>
+            </button>
+          </div>
+        </div>
+      </li>
+
+      <li class="oss-item" data-project="smart-campus">
+        <div class="oss-thumb">
+          <img src="assets/项目二.png" alt="智汇校园平台" loading="lazy"
+               style="width:240px;border-radius:5px;border:1px solid var(--border);display:block"
+               onerror="this.outerHTML='<div class=oss-thumb-placeholder style=width:240px;height:150px>智汇校园</div>'" />
+        </div>
+        <div class="oss-body">
+          <div class="proj-name" data-i18n="proj.smartcampus.name">智汇校园 — AI驱动的一站式校园活动服务平台</div>
+          <div class="proj-meta" data-i18n="proj.smartcampus.meta">"华工杯"第二届AI应用创新大赛 · 2026 · 核心负责人</div>
+          <div class="proj-desc" data-i18n="proj.smartcampus.desc">
+            针对高校活动信息碎片化、报名流程繁琐等痛点，设计并开发的智慧校园活动管理平台。
+            以 Vue 3 + Vite 构建，实现活动信息聚合、多维分类检索、智能推荐与个人中心全生命周期管理。
+            引入 AI 辅助编程（DeepSeek v4 Pro）完成组件化 UI 架构与响应式布局设计。
+          </div>
+          <div class="proj-docs">
+            <button class="doc-link" data-doc-trigger="smart-campus">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span data-i18n="proj.docs">项目文档</span>
+            </button>
+          </div>
+        </div>
+      </li>
+
+      <li class="oss-item" data-project="topology">
+        <div class="oss-thumb">
+          <img src="assets/项目三.png" alt="轮腿机器人结构设计" loading="lazy"
+               style="width:240px;border-radius:5px;border:1px solid var(--border);display:block"
+               onerror="this.outerHTML='<div class=oss-thumb-placeholder style=width:240px;height:150px>轮腿机器人</div>'" />
+        </div>
+        <div class="oss-body">
+          <div class="proj-name" data-i18n="proj.topology.name">轮腿机器人结构设计</div>
+          <div class="proj-meta" data-i18n="proj.topology.meta">全国大学生机械工程创新创意大赛 · 国家一等奖 · 2026 · 第二负责人</div>
+          <div class="proj-desc" data-i18n="proj.topology.desc">
+            设计了一款集成Mecanum轮式底盘与7自由度机械臂的轮腿复合机器人。底盘采用四麦克纳姆轮布局，实现360°全向移动；
+            搭载7自由度串联机械臂，基于D-H参数法进行运动学建模与分析。主体结构采用铝合金与钛合金材料，关键部件选用
+            CF/PEEK复合材料，兼顾强度与轻量化需求。完成整机结构设计、运动学仿真与关键零部件选型校核。
+          </div>
+          <div class="proj-docs">
+            <button class="doc-link" data-doc-trigger="topology">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span data-i18n="proj.docs">项目文档</span>
+            </button>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <hr class="unseen-section-divider" />
+
+  <!-- ======================================================
+       HONORS — Timeline
+  ====================================================== -->
+  <section id="honors">
+    <h2 class="section-title" data-i18n="section.honors">Honors &amp; Awards</h2>
+    <ul class="honors-list">
+      <li class="honor-item">
+        <div class="honor-year" data-i18n="honor.0.year">2025</div>
+        <div class="honor-dot"></div>
+        <div class="honor-body">
+          <div class="honor-title" data-i18n="honor.0.title">校机器人竞赛二等奖</div>
+          <div class="honor-detail" data-i18n="honor.0.detail">自主导航移动机器人项目 · 武汉理工大学</div>
+        </div>
+      </li>
+      <li class="honor-item">
+        <div class="honor-year" data-i18n="honor.1.year">2025</div>
+        <div class="honor-dot"></div>
+        <div class="honor-body">
+          <div class="honor-title" data-i18n="honor.1.title">优秀院级学生干部</div>
+          <div class="honor-detail" data-i18n="honor.1.detail">机电工程学院团委</div>
+        </div>
+      </li>
+      <li class="honor-item">
+        <div class="honor-year" data-i18n="honor.2.year">2024</div>
+        <div class="honor-dot"></div>
+        <div class="honor-body">
+          <div class="honor-title" data-i18n="honor.2.title">校级奖学金</div>
+          <div class="honor-detail" data-i18n="honor.2.detail">武汉理工大学 · 学业优秀奖</div>
+        </div>
+      </li>
+      <li class="honor-item">
+        <div class="honor-year" data-i18n="honor.3.year">2024</div>
+        <div class="honor-dot"></div>
+        <div class="honor-body">
+          <div class="honor-title" data-i18n="honor.3.title">中国高校智能机器人创意大赛</div>
+          <div class="honor-detail" data-i18n="honor.3.detail">参赛作品：Handy 家用机器人 · 主题一自制实物组</div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <hr class="unseen-section-divider" />
+
+  <!-- ======================================================
+       HOBBIES — Grid
+  ====================================================== -->
+  <section id="hobbies">
+    <h2 class="section-title" data-i18n="section.hobbies">Life &amp; Hobbies</h2>
+    <div class="hobbies-grid">
+      <div class="hobby-card">
+        <div class="hobby-icon">📷</div>
+        <h3 class="hobby-name" data-i18n="hobby.0.name">摄影</h3>
+        <p class="hobby-desc" data-i18n="hobby.0.desc">用镜头记录工程之美与生活瞬间，喜欢拍摄机械结构与自然光影。相机是我的第三只眼睛。</p>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon">🏔️</div>
+        <h3 class="hobby-name" data-i18n="hobby.1.name">旅行</h3>
+        <p class="hobby-desc" data-i18n="hobby.1.desc">背包旅行爱好者，走过山川湖海，在不同的风景中寻找设计的灵感与生活的意义。</p>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon">📚</div>
+        <h3 class="hobby-name" data-i18n="hobby.2.name">阅读</h3>
+        <p class="hobby-desc" data-i18n="hobby.2.desc">广泛阅读工程、科幻与人文书籍，相信跨学科的思维碰撞能带来创新的工程解决方案。</p>
+      </div>
+      <div class="hobby-card">
+        <div class="hobby-icon">⚽</div>
+        <h3 class="hobby-name" data-i18n="hobby.3.name">运动</h3>
+        <p class="hobby-desc" data-i18n="hobby.3.desc">热爱足球与长跑，运动是保持精力充沛的秘诀，也是磨炼意志力的最好方式。</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="unseen-section-divider" />
+
+  <!-- ======================================================
+       PLAN — Three columns
+  ====================================================== -->
+  <section id="plan">
+    <h2 class="section-title" data-i18n="section.plan">Research &amp; Study Plan</h2>
+    <div class="plan-grid">
+      <div class="plan-card">
+        <div class="plan-period" data-i18n="plan.short.label">短期目标</div>
+        <ul class="plan-items">
+          <li data-i18n="plan.short.0">完成机械设计课程设计</li>
+          <li data-i18n="plan.short.1">深入学习 ROS2 与机器人导航</li>
+          <li data-i18n="plan.short.2">准备机器人竞赛实物制作</li>
+          <li data-i18n="plan.short.3">提升英语六级成绩</li>
+        </ul>
+      </div>
+      <div class="plan-card">
+        <div class="plan-period" data-i18n="plan.mid.label">中期目标</div>
+        <ul class="plan-items">
+          <li data-i18n="plan.mid.0">发表一篇机器人方向学术论文</li>
+          <li data-i18n="plan.mid.1">完成企业实习，积累工程经验</li>
+          <li data-i18n="plan.mid.2">掌握深度学习与机器视觉基础</li>
+          <li data-i18n="plan.mid.3">参加全国大学生机械创新大赛</li>
+        </ul>
+      </div>
+      <div class="plan-card">
+        <div class="plan-period" data-i18n="plan.long.label">长期方向</div>
+        <ul class="plan-items">
+          <li data-i18n="plan.long.0">攻读机器人/智能制造方向研究生</li>
+          <li data-i18n="plan.long.1">深入智能机器人系统研究</li>
+          <li data-i18n="plan.long.2">成为优秀的机器人工程师</li>
+          <li data-i18n="plan.long.3">推动中国智能制造技术发展</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <hr class="unseen-section-divider" />
+
+  <!-- ======================================================
+       CONTACT
+  ====================================================== -->
+  <section id="contact">
+    <h2 class="section-title" data-i18n="section.contact">Contact</h2>
+    <div class="contact-grid">
+      <div class="contact-items">
+        <a href="mailto:382365@whut.edu.cn" class="contact-item">
+          <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+          <span class="contact-value">382365@whut.edu.cn</span>
+        </a>
+        <a href="http://smee.whut.edu.cn/" target="_blank" class="contact-item">
+          <span class="contact-label" data-i18n="contact.addressLabel">地址</span>
+          <span class="contact-value" data-i18n="contact.addressValue">武汉理工大学 · 机电工程学院</span>
+        </a>
+        <a href="https://github.com/chengxi024-hub" target="_blank" class="contact-item">
+          <span class="contact-label" data-i18n="contact.githubLabel">GitHub</span>
+          <span class="contact-value">github.com/chengxi024-hub</span>
+        </a>
+      </div>
+      <form class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <input type="text" class="form-input" id="form-name" data-i18n-placeholder="form.namePlaceholder" placeholder="你的名字" required minlength="2" />
+            <span class="form-error"></span>
+          </div>
+          <div class="form-field">
+            <input type="email" class="form-input" id="form-email" data-i18n-placeholder="form.emailPlaceholder" placeholder="邮箱地址" required />
+            <span class="form-error"></span>
+          </div>
+        </div>
+        <div class="form-field">
+          <textarea class="form-input form-textarea" id="form-message" rows="4" data-i18n-placeholder="form.messagePlaceholder" placeholder="写下你想说的话..." required minlength="10"></textarea>
+          <span class="form-error"></span>
+        </div>
+        <button type="submit" class="form-submit">
+          <span class="form-submit-text" data-i18n="form.submit">发送消息</span>
+          <span class="form-submit-loader" hidden></span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="site-footer">
+    <p data-i18n="footer.text">&copy; 2026 程曦 &nbsp;·&nbsp; 武汉理工大学机电工程学院 &nbsp;·&nbsp; 机械工程卓越工程师班</p>
+  </footer>
+
+</div><!-- /.container -->
+
+<!-- ======================================================
+     BACK TO TOP
+====================================================== -->
+<button class="back-to-top" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20">
+    <path d="M18 15l-6-6-6 6"/>
+  </svg>
+</button>
+
+<!-- ======================================================
+     PROJECT MODAL
+====================================================== -->
+<div class="modal-overlay" id="project-modal">
+  <div class="modal-card">
+    <button class="modal-close" id="modal-close" aria-label="关闭">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<!-- ======================================================
+     DOCUMENT SELECTOR MODAL
+====================================================== -->
+<div class="modal-overlay" id="doc-modal">
+  <div class="modal-card doc-selector-card" id="doc-modal-card">
+    <button class="modal-close" id="doc-modal-close" aria-label="关闭">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+    <!-- Selector View -->
+    <div id="doc-selector-view">
+      <h2 class="modal-title" style="text-align:center;margin-bottom:4px" id="doc-modal-title"></h2>
+      <p class="modal-meta" style="text-align:center;margin-bottom:24px" data-i18n="doc.modal.meta">项目文档</p>
+      <div class="doc-selector-grid" id="doc-selector-grid"></div>
+    </div>
+    <!-- Preview View -->
+    <div id="doc-preview-view" style="display:none;">
+      <button class="doc-back-btn" id="doc-back-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M15 18l-6-6 6-6"/></svg>
+        <span data-i18n="doc.modal.back">返回</span>
+      </button>
+      <div id="doc-preview-content"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
